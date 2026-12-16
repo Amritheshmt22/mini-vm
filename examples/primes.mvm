@@ -1,0 +1,27 @@
+// Primes below 50: a while loop, a function with an early return, and a
+// boolean built from a comparison.
+fn is_prime(n) {
+    if (n < 2) {
+        return false;
+    }
+    let d = 2;
+    while (d * d <= n) {
+        if (n % d == 0) {
+            return false;
+        }
+        d = d + 1;
+    }
+    return true;
+}
+
+let n = 2;
+let count = 0;
+while (n < 50) {
+    if (is_prime(n)) {
+        print(n);
+        count = count + 1;
+    }
+    n = n + 1;
+}
+print("count:");
+print(count);
