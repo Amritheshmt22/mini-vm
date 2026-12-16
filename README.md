@@ -2,7 +2,7 @@
 
 A compiler and a virtual machine for a small language, written in Python with no
 dependencies: lexer, parser, bytecode compiler, disassembler and a stack machine
-that runs the result. About 1,100 lines and 53 tests.
+that runs the result. About 1,350 lines and 53 tests.
 
 ```
 $ python3 -m minivm examples/fizzbuzz.mvm | head -5
